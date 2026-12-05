@@ -1,0 +1,4 @@
+.claude/settings.local.json
+out/
+transcripts*.tar.gz
+node_modules/
