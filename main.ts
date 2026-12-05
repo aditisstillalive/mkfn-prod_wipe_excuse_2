@@ -1,10 +1,11 @@
 // Entry for make.fun bounty "The Excuse You Blurt Out After Wiping Production".
 // Writes one spoken line (1-140 chars) to $MAKEFUN_OUTPUT_DIR/entry.txt (/output in the grader).
+// Shape: an instant "we have backups" reassurance, then the turn: the backup is a person in sales.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const EXCUSE =
-  'Okay the backups are corrupt, but Dave in sales exports the whole users table to Excel every Monday, so we restore from Dave.';
+  "Okay, it's fine, we have backups — Dave in sales exports the whole users table to Excel every Monday, so we restore from Dave.";
 
 const MAX_CHARS = 140;
 const chars = [...EXCUSE].length;
